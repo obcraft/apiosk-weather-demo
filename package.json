@@ -1,0 +1,14 @@
+{
+  "name": "weather-api",
+  "version": "1.0.0",
+  "description": "A simple dummy-data weather API with 5 endpoints across different HTTP methods.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
